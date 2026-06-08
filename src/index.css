@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #1a3a5c;
+    background-color: #F0F7F9;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .module-card {
+    @apply bg-white rounded-lg p-6 shadow-sm;
+    border-left: 4px solid #028090;
+    box-shadow: 0 2px 12px rgba(2, 128, 144, 0.12);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .module-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(2, 128, 144, 0.2);
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white transition-all duration-200;
+    background-color: #028090;
+  }
+
+  .btn-primary:hover {
+    background-color: #026d7a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(2, 128, 144, 0.4);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold border-2 transition-all duration-200;
+    border-color: white;
+    color: white;
+  }
+
+  .btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-1px);
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white transition-all duration-200;
+    background-color: #E8A838;
+  }
+
+  .btn-gold:hover {
+    background-color: #d4962a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(232, 168, 56, 0.4);
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold mb-4;
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #1a3a5c;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-gray-600 mb-10 max-w-2xl;
+  }
+
+  .kpi-card {
+    @apply text-center p-6 rounded-xl;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .nav-link {
+    @apply text-sm font-medium transition-colors duration-200 relative;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #E8A838;
+    transition: width 0.25s ease;
+  }
+
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    width: 100%;
+  }
+
+  .chart-bar {
+    transition: width 1s ease-out;
+  }
+
+  .tag-error {
+    @apply px-2 py-0.5 rounded text-xs font-semibold;
+  }
+
+  .annotation-example {
+    @apply font-mono text-sm p-4 rounded-lg bg-gray-50 border border-gray-200;
+    direction: rtl;
+    unicode-bidi: bidi-override;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

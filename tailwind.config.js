@@ -1,0 +1,86 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        teal: {
+          DEFAULT: '#028090',
+          50: '#e6f5f7',
+          100: '#b3e0e5',
+          200: '#80cbd3',
+          300: '#4db6c1',
+          400: '#1aa1af',
+          500: '#028090',
+          600: '#026d7a',
+          700: '#015a64',
+          800: '#01474e',
+          900: '#003438',
+        },
+        navy: {
+          DEFAULT: '#1a3a5c',
+          50: '#e8edf3',
+          100: '#b9cad9',
+          200: '#8aa7bf',
+          300: '#5b84a5',
+          400: '#2c618b',
+          500: '#1a3a5c',
+          600: '#16314e',
+          700: '#122840',
+          800: '#0e1f32',
+          900: '#0a1624',
+        },
+        gold: {
+          DEFAULT: '#E8A838',
+          50: '#fdf5e8',
+          100: '#f8e4b8',
+          200: '#f3d388',
+          300: '#eec258',
+          400: '#e9b128',
+          500: '#E8A838',
+          600: '#d4962a',
+          700: '#b07c22',
+          800: '#8c621a',
+          900: '#684812',
+        },
+        coral: {
+          DEFAULT: '#E05A4E',
+          50: '#fcecea',
+          100: '#f6bfbb',
+          200: '#f0928c',
+          300: '#ea655d',
+          400: '#e55c50',
+          500: '#E05A4E',
+          600: '#c94d42',
+          700: '#a74036',
+          800: '#85332a',
+          900: '#63261e',
+        },
+      },
+      fontFamily: {
+        display: ['Playfair Display', 'Georgia', 'serif'],
+        body: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      backgroundImage: {
+        'hero-gradient': 'linear-gradient(135deg, #1a3a5c 0%, #028090 100%)',
+        'card-gradient': 'linear-gradient(135deg, #028090 0%, #1a3a5c 100%)',
+      },
+      animation: {
+        'count-up': 'countUp 1s ease-out forwards',
+        'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+        'fade-in': 'fadeIn 0.5s ease-out forwards',
+      },
+      keyframes: {
+        fadeInUp: {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
